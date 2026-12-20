@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.azikoabduganiev_cmyk.ironbase",
+        "sha256_cert_fingerprints": ["3F:AE:CB:00:9F:BB:18:1F:7F:C8:CD:A0:10:F7:3C:38:A0:0D:83:44:F0:AA:1B:10:F4:9C:D1:ED:72:BC:FF:44"]
+      }
+    }]
